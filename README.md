@@ -1,4 +1,5 @@
 ## Hi There I'm Berkay👋
-<img width="438" height="401" alt="indir65" src="https://github.com/user-attachments/assets/01c006be-9bfd-4847-af0b-4ff51f99dc73" />
+<img width="337" height="309" alt="indir50" src="https://github.com/user-attachments/assets/490a270e-57a7-4266-b5af-43bfad1b9cbc" />
+
 
 
