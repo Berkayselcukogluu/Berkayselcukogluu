@@ -1,2 +1,3 @@
 ## Hi There I'm Berkay👋
-<img width="675" height="618" alt="indir" src="https://github.com/user-attachments/assets/8de96ef6-ac87-47ac-a7a5-1c5ba2bd1d79" />
+<img width="337" height="309" alt="indir50" src="https://github.com/user-attachments/assets/cc35ec49-a389-4dd9-a7f4-e573000828d9" />
+
