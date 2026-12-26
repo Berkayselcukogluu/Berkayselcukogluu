@@ -13,13 +13,8 @@ Software developer focused on **backend automation**, **desktop utilities**, and
 
 ## Tech Stack
 
-- **Languages:** Python, Rust, SQL, JavaScript, Batch
-- **Backend & Data:** Flask, SQLAlchemy, SQLite, SQL Server, MongoDB, SMTP/IMAP
-- **Desktop & Systems:** PyQt6, egui, Win32 API, tiny-skia
-- **Tools:** Git, PyInstaller, Cargo
+- **Languages:** Python, Rust, SQL, JavaScript
+- **Backend & APIs: Flask, SQLAlchemy, REST APIs, Webhooks, Third-Party API Integrations
 
-<!-- Add your contact links below when ready:
 ## Connect
-- LinkedIn: https://linkedin.com/in/your-handle
-- Email: your.email@example.com
--->
+- LinkedIn: linkedin.com/in/berkay-selçukoğlu-3457b31a9
