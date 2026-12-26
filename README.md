@@ -15,6 +15,3 @@ Software developer focused on **backend automation**, **desktop utilities**, and
 
 - **Languages:** Python, Rust, SQL, JavaScript
 - **Backend & APIs:** Flask, SQLAlchemy, REST APIs, Webhooks, Third-Party API Integrations
-
-## Connect
-- LinkedIn: linkedin.com/in/berkay-selçukoğlu-3457b31a9
